@@ -21,7 +21,7 @@ CONFIG_USBIP_CORE=y
 CONFIG_USBIP_VHCI_HCD=y
 CONFIG_USBIP_HOST=y
 # ====== 瑞昱无线网卡驱动 ======
-
+CONFIG_RTL8188EU=y
 
 
 # ====== PGSQL支持 ======
