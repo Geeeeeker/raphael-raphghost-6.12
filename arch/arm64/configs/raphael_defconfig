@@ -1,3 +1,5 @@
+# CONFIG_LTO_CLANG is not set
+
 CONFIG_USB_DWC2_DUAL_ROLE=y
 # ====== 开启 zstd 内存压缩（ZRAM 使用 zstd） ======
 CONFIG_ZRAM=y
